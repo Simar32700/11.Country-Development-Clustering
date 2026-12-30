@@ -1,0 +1,13 @@
+{
+  "countries": 167,
+  "selected_linkage": "ward",
+  "selected_k": 2,
+  "selection": "Highest Ward silhouette over k=2..10 with minimum cluster size 5; smaller k wins ties.",
+  "silhouette": 0.39554682668642965,
+  "davies_bouldin": 0.9595687731030046,
+  "calinski_harabasz": 85.13482588538257,
+  "scipy_sklearn_ari": 1.0,
+  "python": "3.11.7",
+  "sklearn": "1.4.2",
+  "scipy": "1.11.4"
+}

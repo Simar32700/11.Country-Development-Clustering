@@ -1,0 +1,16 @@
+{
+  "raw_rows": 167,
+  "clean_rows": 167,
+  "duplicates_removed": 0,
+  "missing_or_invalid_values": {
+    "gdpp": 0,
+    "income": 0,
+    "life_expec": 0,
+    "child_mort": 0,
+    "inflation": 0,
+    "health": 0
+  },
+  "policy": "Median imputation; retain outliers and negative inflation; alphabetical row order.",
+  "sha256": "046ee922073579422b28855a8922e350a960af4b5724ae9b4eb0dae1fe91416e",
+  "source": "https://raw.githubusercontent.com/Trilochan-Mahapatra/Datasets/main/Country-data.csv"
+}
